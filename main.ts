@@ -1,3 +1,4 @@
+// cells in, values out, no shortcuts taken
 import{mkdirSync,readdirSync,readFileSync,writeFileSync}from'node:fs';
 const I=process.env.MAKEFUN_INPUT_DIR||'/input',O=process.env.MAKEFUN_OUTPUT_DIR||'/output',D=Date.UTC(1899,11,30);
 const E=['#DIV/0!','#VALUE!','#REF!','#NAME?','#N/A','#NUM!','#CIRC!'].map(x=>({e:x})),[D0,V0,R0,N0,A0,U0,C0]=E;
